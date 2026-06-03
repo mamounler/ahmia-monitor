@@ -1,0 +1,18 @@
+{
+    "ransomware": {
+      "severity": "critical",
+      "terms": ["ransomware", "ransom", "lockbit", "blackcat", " alphv"]
+    },
+    "credentials": {
+      "severity": "high",
+      "terms": ["login", "password", "combolist", "credentials", "cookie", "account"]
+    },
+    "data_leak": {
+      "severity": "high",
+      "terms": ["leak", "breach", "database", "dump", "stealer"]
+    },
+    "financial": {
+      "severity": "critical",
+      "terms": ["carding", "cvv", "bank", "paypal", "crypto", "wallet"]
+    }
+  }
