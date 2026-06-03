@@ -1,0 +1,3 @@
+echo "selenium
+requests
+beautifulsoup4"
